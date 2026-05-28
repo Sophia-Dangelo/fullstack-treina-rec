@@ -9,3 +9,6 @@ create table alunos (
 
 
 use treina_recife;
+
+INSERT INTO alunos 
+values  ("Sophia", "Dangelo", "Sophiadangelo012@gmail.com", "2026/05/28");
